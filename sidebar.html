@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script defer src="main.js"></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <main>
+        <aside>
+            <ul class="links">
+                <li class="activeLink" onclick="Navigate(0)"><i class="fa-solid fa-house"></i>
+                    <p>Home</p>
+                </li>
+                <li onclick="Navigate(1)"><i class="fa-solid fa-user"></i>
+                    <p>About Me</p>
+                </li>
+                <li onclick="Navigate(2)"><i class="fa-solid fa-user"></i>
+                    <p>Skilles</p>
+                </li>
+                <li onclick="Navigate(3)"><i class="fa-solid fa-list"></i>
+                    <p>Services</p>
+                </li>
+                <li onclick="Navigate(4)"><i class="fa-solid fa-images"></i>
+                    <p>Gallery</p>
+                </li>
+                <li onclick="Navigate(5)"><i class="fa-solid fa-comments"></i>
+                    <p>Contact Me</p>
+                </li>
+            </ul>
+        </aside>
+        <div class="swiper mySwiper">
+            <div class="SlideContainer swiper-wrapper">
+                <div class="swiper-slide home-slide">
+                    <div class="HomeContent">
+                        <div class="content-container">
+                            <div class="text-block">
+                                <h1>Hi! I'm <span class="stylized-name">Mohamed Hebashy</span>,</h1>
+                                <h2>A <span class="proffesions">Software engineer</span></h2>
+                                <p class="heroline">Talented and motivated (.NET & Angular ) Developer with expertise in
+                                    ASP.NET
+                                    Core, C#, SQL Server, and frontend
+                                    technologies. Passionate about solving problems, building scalable web applications,
+                                    and
+                                    writing clean, efficient code. Constantly expanding my skills and always eager to
+                                    learn, grow, and contribute
+                                    to impactful projects and have some Experience in Django.
+                                </p>
+                                <div class="buttonGroup">
+                                    <button> <a href="#contact_me">Contact Me</a></button>
+                                    <!-- <button>Contact Me</button> -->
+                                </div>
+                            </div>
+                            <div class="SideImg">
+                                <div class="top-right-corner">
+                                    <hr class="hr1">
+                                    <hr class="hr2">
+                                </div>
+                                <img src="images/my.jpg" alt="">
+                                <div class="botton-left-corner">
+                                    <hr class="hr1">
+                                    <hr class="hr2">
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="side-help">Scroll for next side <i class="fa-solid fa-chevron-right fa-shake"></i></p>
+                    </div>
+
+                </div>
+                <div class="swiper-slide">
+                    <div class="about-us">
+                        <h1 class="heading">About Me</h1>
+                        <h3 class="sub-heading">I'm Mohamed Hebashy, <span class="proffesions">A Web Developer</span>
+                        </h3>
+                        <p class="aboutme-deatils">Talented and motivated (.NET & Angular ) Developer with expertise in
+                            ASP.NET Core, C#, SQL Server, and frontend
+                            technologies. Passionate about solving problems, building scalable web applications, and
+                            writing clean, ef
+                            ficient code. Constantly expanding my skills and always eager to learn, grow, and contribute
+                            to impactful
+                            projects and have some Experience in Django</p>
+                        <div class="about-me-division">
+                            <div class="about-me-table">
+                                <!-- <li><span>Experience:</span> 5+ years</li> -->
+                                <li><span>Country:</span> Eygpt</li>
+                                <!-- <li><span>Avability:</span> 24/7</li> -->
+                                <!-- <li><span>Statisfide Clients:</span> 200+</li> -->
+                                <li><span>Age:</span> 22</li>
+                                <li><span>Phone:</span> 01014643708</li>
+                                <li><span>Language Used:</span> Python, C#, JavaScript</li>
+                                <li><span>Graduated From:</span> Fucality of Computer and Artificial Intelegance</li>
+                                <div class="buttonGroup">
+                                    <!-- <button>Hire Me</button> -->
+                                    <button> <a href="#contact_me">Contact Me</a></button>
+                                </div>
+                            </div>
+                            <!-- <div class="skill-bar">
+                                <li>
+                                    <p>HTML</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 99%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <p>CSS</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 80%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <p>JavaScript</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 85%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <p>Python</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 70%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <p>Django</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 60%;"></div>
+                                    </div>
+                                </li>
+                            </div> -->
+                        </div>
+                    </div>
+
+                </div>
+                <div class="swiper-slide">
+                    <div class="about-us">
+                        <h1 class="heading">skilles</h1>
+                        <!-- <h3 class="sub-heading">I'm Full Stack , <span class="proffesions">Web Developer</span> -->
+                        </h3>
+                        <div class="about-me-division">
+
+                            <div class="skill-bar">
+                                <li>
+                                    <p>HTML</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 99%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <p>CSS</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 80%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <p>JavaScript</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 85%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <p>Python</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 70%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <p>Django</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 60%;"></div>
+                                    </div>
+                                </li>
+                            </div>
+                            <div class="skill-bar">
+                                <li>
+                                    <p>Angular</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 87%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <p>Bootstrap</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 75%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <p>C#</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 88%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <p>ASP.NET</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 90%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <p>SQL Server</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 80%;"></div>
+                                    </div>
+                                </li>
+                            </div>
+                            <div class="skill-bar">
+                                <li>
+                                    <p>TypeScript</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 75%;"></div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <p>PostgreSQL</p>
+                                    <div class="bar">
+                                        <div class="active-bar" style="width: 50%;"></div>
+                                    </div>
+                                </li>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="swiper-slide services">
+                    <h1 class="heading">Services</h1>
+                    <div class="service">
+                        <!-- <div class="service-icon">
+                            <i class="fas fa-terminal"></i>
+                        </div> -->
+                        <h2>.NET Developer</h2>
+                        <p>.NET web development services using frameworks like ASP.NET to build secure,
+                            scalable, and dynamic web applications. </p>
+
+                    </div>
+                    <div class="service">
+                        <!-- <div class="service-icon"><i class="fa-solid fa-magnifying-glass"></i></div> -->
+                        <h2>SEO</h2>
+                        <p>I provide professional SEO services to help your website rank higher in search engines, and
+                            improve online visibility.</p>
+
+                    </div>
+                    <div class="service">
+                        <!-- <div class="service-icon"><i class="fas fa-laptop-code"></i></div> -->
+                        <h2>Python Developer</h2>
+                        <p>I offer Python web development services using frameworks like Django to build secure,
+                            scalable, and dynamic web applications.</p>
+
+                    </div>
+                    <div class="service">
+                        <!-- <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div> -->
+                        <h2>Angular Developer</h2>
+                        <p>I provide professional Angular development services to build fast, responsive, and modern web
+                            applications.</p>
+
+                    </div>
+                    <!-- <div class="service">
+                        <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h2>Software Developer</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates possimus
+                            perferendis ratione sapiente deserunt, rem eos velit soluta hic sed? In, at id
+                            soluta ratione optio voluptatem repellat ab similique.</p>
+
+                    </div> -->
+                    <div class="service">
+                        <!-- <div class="service-icon"><i class="fas fa-robot"></i></div> -->
+                        <h2>ML</h2>
+                        <p>I provide basic machine learning services, including projects like handwriting recognition
+                            and simple classification tasks.</p>
+
+                    </div>
+                </div>
+                <div class="swiper-slide gallery">
+                    <h1 class="heading">Gallery</h1>
+                    <div class="project"><img src="images/home.png" alt=""></div>
+                    <div class="project"><img src="images/home2.png" alt=""></div>
+                    <div class="project"><img src="images/details.png" alt=""></div>
+                    <div class="project"><img src="images/content.png" alt=""></div>
+                    <div class="project"><img src="images/dential_home.png" alt=""></div>
+                    <div class="project"><img src="images/login.png" alt=""></div>
+                    <div class="project"><img src="images/about.png" alt=""></div>
+                    <div class="project"><img src="images/dashbord.png" alt=""></div>
+                </div>
+                <div class="swiper-slide home-slide" id="contact_me">
+                    <!-- data-hash="contact_me" -->
+                    <div class="contactMe">
+                        <h1 class="heading">Contact Me</h1>
+                        <div class="contactinfo">
+                            <i class="fa-solid fa-phone"></i>
+                            <h3>Mobile No</h3>
+                            <p>01014643708</p>
+                        </div>
+                        <div class="contactinfo">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <h3>Location</h3>
+                            <p>Dammitta/Eygpt</p>
+                        </div>
+                        <div class="contactinfo">
+                            <i class="fa-regular fa-envelope"></i>
+                            <h3>Email</h3>
+                            <!-- <p>mohamedhebashy497@gmail.com</p> -->
+                            <a href="https://mail.google.com/mail/?view=cm&to=mohamedhebashy497@gmail.com"
+                                target="_blank">
+                                Send Me an Email
+                            </a>
+
+                            <!-- <a href="mailto:mohamedhebashy497@gmail.com">mohamedhebashy497@gmail.com</a> -->
+                        </div>
+
+
+                        <div class="contactinfo">
+                            <i class="fa-regular fa-globe"></i>
+                            <h3>website</h3>
+                            <p>aa.com</p>
+                        </div>
+                        <form action="">
+                            <h2>Send Me A Message
+                                <!-- <div class="socialLinks">
+                                <i class="fa-brands fa-codepen"></i>
+                                <i class="fa-brands fa-codepen"></i>
+                                <i class="fa-brands fa-codepen"></i>
+                                <i class="fa-brands fa-codepen"></i>
+                                <i class="fa-brands fa-codepen"></i>
+                            </div> -->
+                            </h2>
+                            <input type="text" placeholder="name">
+                            <input type="text" placeholder="email">
+                            <textarea rows="7" placeholder="Type your massage here..."></textarea>
+                            <button class="primary">Send</button>
+                        </form>
+                    </div>
+                </div>
+                <!-- <footer>
+                    <li>Copyright 2025 Hebashy</li>
+                </footer> -->
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
